@@ -1,0 +1,10 @@
+[package]
+name = "gpcal"
+version = "0.1.0"
+edition = "2024"
+description = "A simple calculator built with GPUI"
+license = "MIT"
+repository = "https://github.com/shenjiangqiu/gpcal"
+
+[dependencies]
+gpui-kit = "0.11.0"

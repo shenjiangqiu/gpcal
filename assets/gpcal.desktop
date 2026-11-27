@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=gpcal
+GenericName=Calculator
+Comment=A simple calculator built with GPUI
+Exec=gpcal
+Icon=gpcal
+Terminal=false
+Categories=Utility;Calculator;
+Keywords=math;arithmetic;numbers;
+StartupNotify=true
+StartupWMClass=gpcal
